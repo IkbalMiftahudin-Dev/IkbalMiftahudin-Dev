@@ -138,27 +138,3 @@ const ikbal = {
     </td>
   </tr>
 </table>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&hide_border=false&bg_color=0d1117&border_color=1e293b&title_color=22d3ee&icon_color=6366f1&text_color=e2e8f0" alt="Ikbal's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&langs_count=8&hide_border=false&bg_color=0d1117&border_color=1e293b&title_color=22d3ee&text_color=e2e8f0" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&background=0d1117&border=1e293b&stroke=1e293b&ring=22d3ee&fire=6366f1&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=94a3b8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IkbalMiftahudin-Dev&bg_color=0d1117&color=e2e8f0&line=22d3ee&point=6366f1&area=true&area_color=06b6d4&hide_border=false&custom_title=Contribution%20Activity" alt="Contribution Graph" width="100%" />
-</p>
-
----
-
-<!-- Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:06b6d4,100:0f172a&height=110&section=footer&text=Let's%20Build%20Something%20Amazing%20Together!&fontSize=20&fontColor=ffffff&fontAlignY=70" alt="Footer Banner" width="100%" />
-</p>
