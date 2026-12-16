@@ -1,0 +1,23 @@
+name: Run Green Script
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Jalankan green.py
+        run: |
+          git config user.name "IkbalMiftahudin-Dev"
+          git config user.email "ikbalmiftahudin151105@gmail.com"
+          python green.py
+          git push
