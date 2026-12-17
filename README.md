@@ -1,6 +1,6 @@
 <!-- Dev Arcade Game Header -->
 <p align="center">
-  <img src="./dev-arcade.svg" width="100%" alt="Ikbal Dev Arcade Header" />
+  <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/dev-arcade.svg" width="100%" alt="Ikbal Dev Arcade Header" />
 </p>
 
 <!-- Quick Connect -->
