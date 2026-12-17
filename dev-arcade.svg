@@ -1,23 +1,23 @@
-svg_content = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" width="850" height="280">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0f172a" />
     </linearGradient>
     <linearGradient id="cyanBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06b6d4"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#22d3ee" />
     </linearGradient>
     <linearGradient id="purpleBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#c084fc"/>
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
     </linearGradient>
     <linearGradient id="greenBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#34d399"/>
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
     </linearGradient>
     <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
-      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5"/>
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5" />
     </pattern>
 
     <style>
@@ -66,107 +66,100 @@ svg_content = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" w
     </style>
   </defs>
 
-  <!-- Main Frame -->
-  <rect x="2" y="2" width="846" height="276" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  
+  <rect x="2" y="2" width="846" height="276" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2" />
 
-  <!-- Top Arcade / IDE Bar -->
-  <path d="M 2 16 Q 2 2 16 2 L 834 2 Q 848 2 848 16 L 848 36 L 2 36 Z" fill="#1e293b" opacity="0.7"/>
-  <circle cx="24" cy="19" r="5" fill="#f43f5e"/>
-  <circle cx="42" cy="19" r="5" fill="#facc15"/>
-  <circle cx="60" cy="19" r="5" fill="#10b981"/>
+  
+  <path d="M 2 16 Q 2 2 16 2 L 834 2 Q 848 2 848 16 L 848 36 L 2 36 Z" fill="#1e293b" opacity="0.7" />
+  <circle cx="24" cy="19" r="5" fill="#f43f5e" />
+  <circle cx="42" cy="19" r="5" fill="#facc15" />
+  <circle cx="60" cy="19" r="5" fill="#10b981" />
   <text x="425" y="23" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="bold" letter-spacing="2" class="mono">IKBAL_OS // DEV_ARCADE_v2.6</text>
-  <circle cx="768" cy="19" r="4" fill="#10b981" class="blink"/>
+  <circle cx="768" cy="19" r="4" fill="#10b981" class="blink" />
   <text x="778" y="23" fill="#10b981" font-size="11" font-weight="bold" class="mono">ONLINE</text>
 
-  <!-- ================= LEFT PANEL: PLAYER PROFILE ================= -->
-  <rect x="18" y="48" width="342" height="190" rx="10" fill="#020617" stroke="#1e293b" stroke-width="1.5"/>
+  
+  <rect x="18" y="48" width="342" height="190" rx="10" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
 
   <text x="34" y="72" fill="#22d3ee" font-size="11" font-weight="bold" letter-spacing="1.5" class="mono">PLAYER 1 // CHARACTER SHEET</text>
   <text x="34" y="96" fill="#ffffff" font-size="19" font-weight="bold" class="sans">Ikbal Miftahudin</text>
   <text x="34" y="114" fill="#94a3b8" font-size="11.5" class="mono">Full-Stack • AI Agents • 3D Web</text>
 
-  <!-- Skill Bar 1: Full-Stack -->
+  
   <text x="34" y="138" fill="#e2e8f0" font-size="10.5" font-weight="bold" class="mono">WEB   [Laravel • Next.js]</text>
   <text x="344" y="138" text-anchor="end" fill="#22d3ee" font-size="10.5" font-weight="bold" class="mono">95%</text>
-  <rect x="34" y="144" width="310" height="7" rx="3.5" fill="#1e293b"/>
-  <rect x="34" y="144" width="294" height="7" rx="3.5" fill="url(#cyanBar)" class="bar-anim"/>
+  <rect x="34" y="144" width="310" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="34" y="144" width="294" height="7" rx="3.5" fill="url(#cyanBar)" class="bar-anim" />
 
-  <!-- Skill Bar 2: AI -->
+  
   <text x="34" y="168" fill="#e2e8f0" font-size="10.5" font-weight="bold" class="mono">AI    [Gemini • FastAPI]</text>
   <text x="344" y="168" text-anchor="end" fill="#c084fc" font-size="10.5" font-weight="bold" class="mono">90%</text>
-  <rect x="34" y="174" width="310" height="7" rx="3.5" fill="#1e293b"/>
-  <rect x="34" y="174" width="279" height="7" rx="3.5" fill="url(#purpleBar)" class="bar-anim"/>
+  <rect x="34" y="174" width="310" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="34" y="174" width="279" height="7" rx="3.5" fill="url(#purpleBar)" class="bar-anim" />
 
-  <!-- Skill Bar 3: 3D Web -->
+  
   <text x="34" y="198" fill="#e2e8f0" font-size="10.5" font-weight="bold" class="mono">3D    [Three.js • VRM]</text>
   <text x="344" y="198" text-anchor="end" fill="#34d399" font-size="10.5" font-weight="bold" class="mono">85%</text>
-  <rect x="34" y="204" width="310" height="7" rx="3.5" fill="#1e293b"/>
-  <rect x="34" y="204" width="263" height="7" rx="3.5" fill="url(#greenBar)" class="bar-anim"/>
+  <rect x="34" y="204" width="310" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="34" y="204" width="263" height="7" rx="3.5" fill="url(#greenBar)" class="bar-anim" />
 
-  <!-- Location & Quest -->
+  
   <text x="34" y="229" fill="#64748b" font-size="10.5" class="mono">SERVER: Bandung, ID  |  QUEST: Open to Work</text>
 
-  <!-- ================= RIGHT PANEL: BUG BLASTER ARENA ================= -->
-  <rect x="376" y="48" width="456" height="190" rx="10" fill="#020617" stroke="#1e293b" stroke-width="1.5"/>
-  <rect x="376" y="48" width="456" height="190" rx="10" fill="url(#grid)"/>
+  
+  <rect x="376" y="48" width="456" height="190" rx="10" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="376" y="48" width="456" height="190" rx="10" fill="url(#grid)" />
 
-  <!-- Arena HUD -->
+  
   <text x="392" y="68" fill="#22d3ee" font-size="10.5" font-weight="bold" class="mono">STAGE: PRODUCTION</text>
   <text x="816" y="68" text-anchor="end" fill="#facc15" font-size="10.5" font-weight="bold" class="mono">BUGS FIXED: 1,420</text>
 
-  <!-- Enemies (Coding Bugs) -->
+  
   <g class="enemies">
-    <!-- Enemy 1: 404 -->
+    
     <g transform="translate(420, 88)">
-      <rect width="68" height="24" rx="5" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
+      <rect width="68" height="24" rx="5" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5" />
       <text x="34" y="16" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="bold" class="mono">404</text>
     </g>
 
-    <!-- Enemy 2: BUG (Target Utama) -->
+    
     <g transform="translate(520, 88)" class="bug-hit">
-      <rect width="72" height="24" rx="5" fill="#451a03" stroke="#f59e0b" stroke-width="1.5"/>
+      <rect width="72" height="24" rx="5" fill="#451a03" stroke="#f59e0b" stroke-width="1.5" />
       <text x="36" y="16" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="bold" class="mono">BUG</text>
     </g>
     <text x="556" y="83" text-anchor="middle" fill="#34d399" font-size="10" font-weight="bold" class="mono xp-pop">+FIXED!</text>
 
-    <!-- Enemy 3: CORS -->
+    
     <g transform="translate(624, 88)">
-      <rect width="72" height="24" rx="5" fill="#2e1065" stroke="#a855f7" stroke-width="1.5"/>
+      <rect width="72" height="24" rx="5" fill="#2e1065" stroke="#a855f7" stroke-width="1.5" />
       <text x="36" y="16" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="bold" class="mono">CORS</text>
     </g>
 
-    <!-- Enemy 4: NULL -->
+    
     <g transform="translate(728, 88)">
-      <rect width="68" height="24" rx="5" fill="#500724" stroke="#ec4899" stroke-width="1.5"/>
+      <rect width="68" height="24" rx="5" fill="#500724" stroke="#ec4899" stroke-width="1.5" />
       <text x="34" y="16" text-anchor="middle" fill="#fbcfe8" font-size="11" font-weight="bold" class="mono">NULL</text>
     </g>
   </g>
 
-  <!-- Player Dev Ship & Lasers -->
+  
   <g class="ship">
-    <!-- Laser Bolts -->
-    <rect x="602" y="182" width="4" height="14" rx="2" fill="#22d3ee" class="laser1"/>
-    <rect x="602" y="182" width="4" height="14" rx="2" fill="#38bdf8" class="laser2"/>
+    
+    <rect x="602" y="182" width="4" height="14" rx="2" fill="#22d3ee" class="laser1" />
+    <rect x="602" y="182" width="4" height="14" rx="2" fill="#38bdf8" class="laser2" />
 
-    <!-- Ship Body -->
+    
     <g transform="translate(574, 194)">
-      <rect x="0" y="6" width="60" height="22" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1.8"/>
+      <rect x="0" y="6" width="60" height="22" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1.8" />
       <text x="30" y="21" text-anchor="middle" fill="#22d3ee" font-size="12" font-weight="bold" class="mono">&lt;/&gt;</text>
-      <!-- Thrusters -->
-      <rect x="14" y="28" width="8" height="4" rx="1" fill="#f43f5e" class="blink"/>
-      <rect x="38" y="28" width="8" height="4" rx="1" fill="#f43f5e" class="blink"/>
+      
+      <rect x="14" y="28" width="8" height="4" rx="1" fill="#f43f5e" class="blink" />
+      <rect x="38" y="28" width="8" height="4" rx="1" fill="#f43f5e" class="blink" />
     </g>
   </g>
 
-  <!-- ================= BOTTOM TICKER ================= -->
+  
   <text x="425" y="262" text-anchor="middle" fill="#64748b" font-size="11" letter-spacing="1" class="mono">
     <tspan fill="#22d3ee" class="blink">▶</tspan> PRESS START  •  LARAVEL  •  NEXT.JS 15  •  TYPESCRIPT  •  PYTHON  •  FASTAPI  •  THREE.JS  •  GEMINI AI
   </text>
 </svg>
-"""
-
-with open("dev-arcade.svg", "w", encoding="utf-8") as f:
-    f.write(svg_content)
-
-print("Successfully generated dev-arcade.svg")
-
