@@ -115,17 +115,7 @@
 ## 📊 Player Telemetry
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b&border_radius=10" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&background=0f172a&border=1e293b&stroke=1e293b&ring=22d3ee&fire=f43f5e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak" />
-</p>
-
----
-
-<!-- ==================== FOOTER ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:06b6d4&height=120&section=footer&text=LET'S%20BUILD%20SOMETHING%20EPIC%20TOGETHER&fontSize=20&fontColor=22d3ee&fontAlignY=65" width="100%" />
+  <img height="130" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
+  <img height="130" src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&background=0f172a&border=1e293b&stroke=1e293b&ring=22d3ee&fire=f43f5e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak" />
+  <img height="130" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b&border_radius=10" alt="Top Languages" />
 </p>
