@@ -115,7 +115,10 @@
 ## 📊 Player Telemetry
 
 <p align="center">
-  <img height="130" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
-  <img height="130" src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&background=0f172a&border=1e293b&stroke=1e293b&ring=22d3ee&fire=f43f5e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak" />
-  <img height="130" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b&border_radius=10" alt="Top Languages" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&card_width=495&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
+  <br />
+  <img width="100%" src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&card_width=495&background=0f172a&border=1e293b&stroke=1e293b&ring=22d3ee&fire=f43f5e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak" />
+  <br />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&card_width=495&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b&border_radius=10" alt="Top Languages" />
 </p>
+
