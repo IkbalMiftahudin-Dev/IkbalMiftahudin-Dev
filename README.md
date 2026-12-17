@@ -20,9 +20,11 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/divider.svg" width="100%" alt="divider" />
+</p>
 
-## 🎒 Inventory & Loadout (Tech Stack)
+### $\color{#22D3EE}\textsf{\textbf{🎒 Inventory \& Loadout (Tech Stack)}}$
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,py,fastapi,threejs&perline=10" alt="Core Stack" />
@@ -39,9 +41,11 @@
 | **🤖 AI & Extensions** | `Google Gemini API` `Function Calling` `Chrome Extension (Manifest V3)` `Web Speech API` `VRM & Custom Shaders` |
 | **⚙️ Database & DevOps** | `MySQL` `PostgreSQL` `Git & GitHub` `Vite` `Vercel` `XAMPP` |
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/divider.svg" width="100%" alt="divider" />
+</p>
 
-## 🏆 Featured Quests (Projects)
+### $\color{#C084FC}\textsf{\textbf{🏆 Featured Quests (Projects)}}$
 
 <table>
   <tr>
@@ -110,13 +114,14 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/divider.svg" width="100%" alt="divider" />
+</p>
 
-## 📊 Player Telemetry
+### $\color{#34D399}\textsf{\textbf{📊 Player Telemetry}}$
 
 <p align="center">
   <img height="112" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
   <img height="112" src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&background=0f172a&border=1e293b&stroke=1e293b&ring=22d3ee&fire=f43f5e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak" />
   <img height="112" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b&border_radius=10" alt="Top Languages" />
 </p>
-
