@@ -3,20 +3,6 @@
   <img src="https://github.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/blob/main/dev-arcade.svg?raw=true" width="100%" alt="Ikbal Dev Arcade Header" />
 </p>
 
-<!-- Quick Connect -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IkbalMiftahudin-Dev&label=Profile%20Views&color=06b6d4&style=for-the-badge" alt="Profile Views" />
-  <a href="mailto:ikbalmiftahudin15@upi.edu">
-    <img src="https://img.shields.io/badge/Email-ikbalmiftahudin15%40upi.edu-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ikbal-miftahudin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://kontrakan-teh-amoy.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Live%203D%20Demo-Kontrakan%20Teh%20Amoy-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Live Demo" />
-  </a>
-</p>
-
 ---
 
 ## 🛠️ Tech Stack & Tools
