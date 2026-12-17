@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 18" width="850" height="18">
+  <defs>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0" />
+      <stop offset="20%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="80%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .scanner { animation: scan 3s ease-in-out infinite alternate; }
+      .dot { animation: blink 1.5s infinite; }
+      @keyframes scan {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(320px); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="8" width="850" height="2" rx="1" fill="url(#neonLine)" opacity="0.85" />
+
+  
+  <rect x="365" y="7" width="120" height="4" rx="2" fill="url(#pulseBeam)" class="scanner" />
+
+  
+  <polygon points="425,3 431,9 425,15 419,9" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5" />
+  <circle cx="425" cy="9" r="2" fill="#c084fc" class="dot" />
+</svg>
