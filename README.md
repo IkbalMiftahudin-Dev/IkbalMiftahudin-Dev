@@ -20,11 +20,17 @@
   </a>
 </p>
 
+<br />
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/divider.svg" width="100%" alt="divider" />
 </p>
 
-### $\color{#22D3EE}\textsf{\textbf{🎒 Inventory \& Loadout (Tech Stack)}}$
+<br />
+
+### $\color{#22D3EE}\textsf{\textbf{🎒 Inventory + Loadout (Tech Stack)}}$
+
+<br />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,py,fastapi,threejs&perline=10" alt="Core Stack" />
@@ -41,11 +47,17 @@
 | **🤖 AI & Extensions** | `Google Gemini API` `Function Calling` `Chrome Extension (Manifest V3)` `Web Speech API` `VRM & Custom Shaders` |
 | **⚙️ Database & DevOps** | `MySQL` `PostgreSQL` `Git & GitHub` `Vite` `Vercel` `XAMPP` |
 
+<br />
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/divider.svg" width="100%" alt="divider" />
 </p>
 
+<br />
+
 ### $\color{#C084FC}\textsf{\textbf{🏆 Featured Quests (Projects)}}$
+
+<br />
 
 <table>
   <tr>
@@ -114,11 +126,17 @@
   </tr>
 </table>
 
+<br />
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/divider.svg" width="100%" alt="divider" />
 </p>
 
+<br />
+
 ### $\color{#34D399}\textsf{\textbf{📊 Player Telemetry}}$
+
+<br />
 
 <p align="center">
   <img height="112" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
