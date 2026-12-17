@@ -1,7 +1,28 @@
-<!-- Dev Arcade Game Header -->
+<!-- ==================== DEV ARCADE HEADER ==================== -->
 <p align="center">
-  <img src="https://github.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/blob/main/dev-arcade.svg?raw=true" width="100%" alt="Ikbal Dev Arcade Header" />
+  <img src="https://raw.githubusercontent.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/main/dev-arcade.svg?v=2" width="100%" alt="Ikbal Dev Arcade Header" />
 </p>
+
+<!-- ==================== QUICK CONNECT HUD ==================== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=IkbalMiftahudin-Dev&label=PLAYERS+VISITED&color=06b6d4&style=for-the-badge" alt="Profile Views" />
+  <a href="https://ikbalmiftahudin-dev.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-ENTER%20PORTAL-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio" />
+  </a>
+  <a href="mailto:ikbalmiftahudin15@upi.edu">
+    <img src="https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/ikbal-miftahudin" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-ADD%20FRIEND-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://kontrakan-teh-amoy.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/3D%20DEMO-PLAY%20LIVE-10b981?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Live 3D Demo" />
+  </a>
+</p>
+
+---
+
+## 🎒 Inventory & Loadout (Tech Stack)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,py,fastapi,threejs&perline=10" alt="Core Stack" />
@@ -11,16 +32,16 @@
 
 <br />
 
-| Category | Technologies |
+| Slot | Equipped Technologies |
 | :--- | :--- |
-| **Frontend & 3D** | `Next.js 15` `React 19` `TypeScript` `JavaScript` `Tailwind CSS` `Alpine.js` `Blade` `Three.js` `HTML5 / CSS3` |
-| **Backend** | `PHP 8` `Laravel` `Python` `FastAPI` `SQLAlchemy` `REST API` |
-| **AI & Extensions** | `Google Gemini API` `Function Calling` `Chrome Extension (Manifest V3)` `Web Speech API` `VRM & Custom Shaders` |
-| **Database & DevOps** | `MySQL` `PostgreSQL` `Git & GitHub` `Vite` `Vercel` `XAMPP` |
+| **⚔️ Frontend & 3D** | `Next.js 15` `React 19` `TypeScript` `JavaScript` `Tailwind CSS` `Alpine.js` `Blade` `Three.js` `HTML5 / CSS3` |
+| **🛡️ Backend** | `PHP 8` `Laravel` `Python` `FastAPI` `SQLAlchemy` `REST API` |
+| **🤖 AI & Extensions** | `Google Gemini API` `Function Calling` `Chrome Extension (Manifest V3)` `Web Speech API` `VRM & Custom Shaders` |
+| **⚙️ Database & DevOps** | `MySQL` `PostgreSQL` `Git & GitHub` `Vite` `Vercel` `XAMPP` |
 
 ---
 
-## 🚀 Featured Projects
+## 🏆 Featured Quests (Projects)
 
 <table>
   <tr>
@@ -88,3 +109,23 @@
     </td>
   </tr>
 </table>
+
+---
+
+## 📊 Player Telemetry
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IkbalMiftahudin-Dev&show_icons=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=06b6d4&border_color=1e293b&border_radius=10" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkbalMiftahudin-Dev&layout=compact&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b&border_radius=10" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=IkbalMiftahudin-Dev&background=0f172a&border=1e293b&stroke=1e293b&ring=22d3ee&fire=f43f5e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak" />
+</p>
+
+---
+
+<!-- ==================== FOOTER ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:06b6d4&height=120&section=footer&text=LET'S%20BUILD%20SOMETHING%20EPIC%20TOGETHER&fontSize=20&fontColor=22d3ee&fontAlignY=65" width="100%" />
+</p>
