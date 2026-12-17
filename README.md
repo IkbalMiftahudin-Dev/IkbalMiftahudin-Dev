@@ -1,58 +1,21 @@
-<!-- Game Banner Header -->
+<!-- Dev Arcade Game Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:06b6d4&height=210&section=header&text=PLAYER%201:%20IKBAL&fontSize=55&fontColor=22d3ee&animation=fadeIn&fontAlignY=38&desc=PRESS%20START%20TO%20EXPLORE%20MY%20CODE&descAlignY=62&descColor=ffffff" width="100%" />
+  <img src="./dev-arcade.svg" width="100%" alt="Ikbal Dev Arcade Header" />
 </p>
 
-<!-- Retro Game Typing Animation -->
+<!-- Quick Connect -->
 <p align="center">
-  <a href="https://github.com/IkbalMiftahudin-Dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&multiline=false&width=720&height=45&lines=LVL+99+FULL-STACK+DEVELOPER+(LARAVEL+%E2%80%A2+NEXT.JS);CRAFTING+AI+ASSISTANTS+%26+3D+WEB+EXPERIENCES;CURRENT+QUEST:+OPEN+FOR+FREELANCE+%26+FULL-TIME;SERVER:+BANDUNG%2C+INDONESIA+%F0%9F%87%AE%F0%9F%87%A9" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- HUD Status Bar -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IkbalMiftahudin-Dev&label=PLAYERS+VISITED&color=06b6d4&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/SERVER-BANDUNG%2C%20ID-0f172a?style=for-the-badge&logo=googlemaps&logoColor=22d3ee" alt="Bandung, Indonesia" />
-  <img src="https://img.shields.io/badge/QUEST-OPEN%20TO%20WORK-10b981?style=for-the-badge&logo=gamepad&logoColor=white" alt="Open to Work" />
-</p>
-
-<!-- Action Buttons / Quick Connect -->
-<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=IkbalMiftahudin-Dev&label=Profile%20Views&color=06b6d4&style=for-the-badge" alt="Profile Views" />
   <a href="mailto:ikbalmiftahudin15@upi.edu">
-    <img src="https://img.shields.io/badge/SEND%20MSG-EMAIL-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ikbalmiftahudin15%40upi.edu-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/your-linkedin-username" target="_blank">
-    <img src="https://img.shields.io/badge/ADD%20FRIEND-LINKEDIN-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/ikbal-miftahudin" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://kontrakan-teh-amoy.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/PLAY%203D%20DEMO-KONTRAKAN%20TEH%20AMOY-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/Live%203D%20Demo-Kontrakan%20Teh%20Amoy-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Live Demo" />
   </a>
 </p>
-
----
-
-## 👨‍💻 About Me
-
-Halo! Saya **Ikbal Miftahudin**, seorang **Full-Stack Web Developer** berbasis di **Bandung, Indonesia** yang senang membangun aplikasi web yang cepat, responsif, dan berdampak nyata — mulai dari sistem manajemen berbasis **Laravel & Next.js**, **Asisten AI (Google Gemini & FastAPI)**, hingga pengalaman **3D Web & Hologram interaktif (Three.js & Chrome Extension)**.
-
-```ts
-const ikbal = {
-  role: "Full-Stack Developer & AI Enthusiast",
-  location: "Bandung, Jawa Barat, Indonesia 🇮🇩",
-  focus: [
-    "Full-Stack Web Apps (Laravel, Next.js, TypeScript)",
-    "AI Agents & Automation (Python, FastAPI, Google Gemini API)",
-    "Interactive 3D Web & Chrome Extensions (Three.js, VRM, Shaders)"
-  ],
-  availability: "Open for Freelance, Projects & Full-Time Opportunities",
-  motto: "Turn complex ideas into clean, interactive, and useful products."
-};
-```
-
-- 🔭 Saat ini fokus mengembangkan **AI Assistant**, **Sistem Informasi Web**, dan **Visualisasi 3D Interaktif**.
-- 🌱 Terus mendalami **AI Agent Workflows**, **TypeScript**, **Three.js**, dan arsitektur backend modern.
-- 🤝 Terbuka untuk kolaborasi proyek **Web Development**, **AI Integration**, maupun **Freelance**.
 
 ---
 
