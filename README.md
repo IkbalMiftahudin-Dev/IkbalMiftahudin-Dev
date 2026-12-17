@@ -3,10 +3,6 @@
   <img src="https://github.com/IkbalMiftahudin-Dev/IkbalMiftahudin-Dev/blob/main/dev-arcade.svg?raw=true" width="100%" alt="Ikbal Dev Arcade Header" />
 </p>
 
----
-
-## 🛠️ Tech Stack & Tools
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,py,fastapi,threejs&perline=10" alt="Core Stack" />
   <br />
